@@ -1,0 +1,5 @@
+{
+  "name": "E-Commerce Platform",
+  "description": "A modern e-commerce platform with dual login (corporate and customer), registration, and a theme switcher for light and dark modes. The login screen features a premium gold and black design.",
+  "requestFramePermissions": []
+}
